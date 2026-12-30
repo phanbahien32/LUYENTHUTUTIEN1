@@ -32,3 +32,17 @@ Lệnh Bài: ngọc lục bảo + thỏi vàng + que
 GIỚI HẠN
 - Ender Dragon, Wither và vài mob (Warden, Piglin...) có AI riêng, có thể theo chủ không chuẩn.
 - Linh thú không tự qua Nether/End theo bạn.
+
+BẢN 1.1
+- Phím K: mở Linh Thú Phổ (chỉ hiện linh thú đang ở gần, cùng thế giới).
+- Phím Z: Đột Kích. V: Chấn Địa (từ Trúc Cơ). B: Thiên Phạt (từ Nguyên Anh). Đổi phím trong Controls.
+  Nếu trùng phím với mod khác, đổi trong Controls.
+- Tiến hóa: Trúc Cơ thành "Linh" (to hơn, có cánh, vòng sáng); Nguyên Anh thành "Thần" (thêm 4 phi kiếm).
+- Hệ: Lôi, Hỏa (đốt), Băng (làm chậm), Mộc (hồi máu).
+- Kiếm: chuột phải phóng kiếm khí. Mặc đủ bộ giáp tiên: chạy nhanh, nhảy cao, ngồi để rơi chậm.
+
+CÔNG THỨC MỚI
+Thanh Phong Kiếm: kiếm kim cương + ngọc lục bảo + lông vũ
+Tử Lôi Kiếm: Thanh Phong Kiếm + cột thu lôi + kim cương
+Xích Hỏa Kiếm: Thanh Phong Kiếm + que quỷ lửa + kim cương
+Mỗi món giáp: giáp kim cương cùng loại + mảnh thạch anh tím + Linh Đan
