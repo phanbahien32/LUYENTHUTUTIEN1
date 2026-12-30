@@ -1,0 +1,34 @@
+LUYỆN THÚ TU TIÊN - Minecraft Java 1.21.1 (Fabric)
+
+A. BUILD RA FILE .JAR (dùng GitHub, miễn phí)
+1. Giải nén file zip.
+2. Vào github.com, tạo tài khoản, bấm New repository.
+3. Chọn "uploading an existing file", kéo TẤT CẢ file và thư mục bên trong vào, bấm Commit.
+4. Kiểm tra có file .github/workflows/build.yml. Thư mục .github là thư mục ẩn, hay bị sót.
+   Nếu thiếu: Add file > Create new file, gõ tên .github/workflows/build.yml, dán nội dung vào.
+5. Mở tab Actions, đợi build xong (dấu tích xanh), tải "luyenthu-mod" ở cuối trang.
+6. Giải nén, lấy file .jar (không lấy file có đuôi -sources).
+Nếu báo dấu X đỏ: mở bước bị lỗi, chép dòng lỗi gửi lại cho Claude.
+
+B. CÀI
+1. Cài Fabric Loader cho 1.21.1 (fabricmc.net).
+2. Chép Fabric API (bản 1.21.1) và file .jar của mod vào thư mục mods.
+
+C. CHƠI
+- Đánh mob cho yếu, chuột phải bằng Linh Thú Phù để thu phục.
+- Lệnh Bài: chuột phải đổi chế độ (Theo chủ / Tọa thiền / Tự do); Shift + chuột phải xem tu vi.
+- Linh thú lên tu vi nhờ hạ quái, ăn Linh Đan, hoặc tọa thiền.
+- Tầng 9 đầy tu vi: cho ăn Đột Phá Đan để độ kiếp (nhiều máu thì dễ qua).
+- Cảnh giới: Luyện Khí > Trúc Cơ > Kim Đan > Nguyên Anh > Hóa Thần.
+
+CÔNG THỨC (ghép không cần xếp hình)
+Phù hạ (x4): 2 giấy + bột đá đỏ
+Phù trung (x2): 2 phù hạ + thỏi vàng
+Phù thượng: phù trung + kim cương
+Linh Đan (x2): lúa mì + táo + bụi đá sáng
+Đột Phá Đan: 2 Linh Đan + kim cương + táo vàng
+Lệnh Bài: ngọc lục bảo + thỏi vàng + que
+
+GIỚI HẠN
+- Ender Dragon, Wither và vài mob (Warden, Piglin...) có AI riêng, có thể theo chủ không chuẩn.
+- Linh thú không tự qua Nether/End theo bạn.

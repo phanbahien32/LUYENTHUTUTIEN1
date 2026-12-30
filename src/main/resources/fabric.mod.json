@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "luyenthu",
+  "version": "1.0.0",
+  "name": "Luyện Thú Tu Tiên",
+  "description": "Thu phục mọi mob và cho linh thú tu luyện.",
+  "environment": "*",
+  "entrypoints": { "main": ["vn.luyenthu.LuyenThu"] },
+  "mixins": ["luyenthu.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}

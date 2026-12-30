@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "luyenthu:phu_ha"
+  },
+  {
+   "item": "luyenthu:phu_ha"
+  },
+  {
+   "item": "minecraft:gold_ingot"
+  }
+ ],
+ "result": {
+  "id": "luyenthu:phu_trung",
+  "count": 2
+ }
+}

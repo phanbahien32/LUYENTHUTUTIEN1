@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "luyenthu:linh_dan"
+  },
+  {
+   "item": "luyenthu:linh_dan"
+  },
+  {
+   "item": "minecraft:diamond"
+  },
+  {
+   "item": "minecraft:golden_apple"
+  }
+ ],
+ "result": {
+  "id": "luyenthu:dot_pha_dan",
+  "count": 1
+ }
+}
